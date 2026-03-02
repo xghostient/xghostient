@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" width="80" height="93">
+  <style>
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+    @keyframes fade {
+      0%, 100% { opacity: 0.6; }
+      50% { opacity: 1; }
+    }
+    .ghost { animation: float 3s ease-in-out infinite, fade 3s ease-in-out infinite; }
+  </style>
+  <g class="ghost">
+    <path d="M60 10 C30 10 10 35 10 65 L10 120 L25 105 L40 120 L55 105 L70 120 L85 105 L100 120 L110 120 L110 65 C110 35 90 10 60 10Z" fill="#888888" opacity="0.9"/>
+    <circle cx="42" cy="55" r="8" fill="#0a0a0a"/>
+    <circle cx="78" cy="55" r="8" fill="#0a0a0a"/>
+    <circle cx="45" cy="53" r="3" fill="#ffffff"/>
+    <circle cx="81" cy="53" r="3" fill="#ffffff"/>
+    <ellipse cx="60" cy="78" rx="6" ry="4" fill="#0a0a0a" opacity="0.5"/>
+  </g>
+</svg>
