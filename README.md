@@ -4,7 +4,7 @@
 
 ### hey, i'm ghost
 
-i build things that run locally and stay private.
+i am returning from oblivion to consciousness
 
 currently haunting publicly:
 - [roomiewatch](https://github.com/xghostient/roomiewatch) — privacy-first roommate surveillance using your laptop webcam
