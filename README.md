@@ -6,6 +6,8 @@
 
 i am returning from oblivion to consciousness
 
+Must Watch: https://www.youtube.com/shorts/ysY9hg-fZgk
+
 currently haunting publicly:
 - [grindx](https://github.com/xghostient/grindx) - A distraction free DSA practice in your terminal
 - [roomiewatch](https://github.com/xghostient/roomiewatch) — privacy-first roommate surveillance using your laptop webcam
