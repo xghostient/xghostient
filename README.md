@@ -12,7 +12,6 @@ currently haunting publicly:
 - [cka](https://github.com/grindxhq/cka) - A Certified Kubernetes Administrator Mock Exam Simulation
 - [grindx](https://github.com/xghostient/grindx) - A distraction free DSA practice in your terminal
 - [dsa-catalog](https://github.com/grindxhq/dsa-catalog) - A DSA catalog for standard problems and test cases
-- [roomiewatch](https://github.com/xghostient/roomiewatch) — privacy-first roommate surveillance using your laptop webcam
 
 ---
 
